@@ -1,5 +1,8 @@
 # Object Detection & Monocular Distance Estimation for Robotics Navigation
 **Author:** Shivendu Kumar
+
+-----
+
 Real-time detection and camera-perspective distance estimation for navigation-critical obstacles (**Cones**, **Barriers**, and **Stop Signs**), fine-tuned with **YOLO26n** and optimized for edge deployment via **ONNX**, **OpenVINO (FP16 / INT8)**, and **TensorRT (FP16)**.
 
 ---
