@@ -1,5 +1,5 @@
 # Object Detection & Monocular Distance Estimation for Robotics Navigation
-
+**Author:** Shivendu Kumar
 Real-time detection and camera-perspective distance estimation for navigation-critical obstacles (**Cones**, **Barriers**, and **Stop Signs**), fine-tuned with **YOLO26n** and optimized for edge deployment via **ONNX**, **OpenVINO (FP16 / INT8)**, and **TensorRT (FP16)**.
 
 ---
@@ -111,3 +111,12 @@ python scripts/benchmark_local.py
 └── src/
     └── distance_estimator.py       # Modular pinhole distance estimator & annotator
 ```
+
+---
+
+## 7. Contact
+
+* **Name:** Shivendu Kumar
+* **Phone:** +91-7209151388
+* **Email:** kumarshivendu47@gmail.com
+* **GitHub:** [ShivenduKmr](https://github.com/ShivenduKmr)
